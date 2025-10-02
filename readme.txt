@@ -13,3 +13,6 @@ Usage of replacer:
         Verbose output
   -workers int
         Number of worker goroutines (default 4)
+
+example:
+  replacer -search "frida" -replace "panda" -dry-run -verbose -dir /mnt/workspace/frida/frida-patch
